@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kreatifan — Platform kreatif Indonesia. Tempat ide kreatif menemukan dukungan, berkembang, dan akhirnya menjadi karya nyata.">
+  <title>Kreatifan — From Idea to Release</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Kreatifan Beranda">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-text">Kreatifan</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#fitur">Fitur</a></li>
+          <li><a href="#cara-kerja">Cara kerja</a></li>
+          <li><a href="#untuk-kreator">Untuk kreator</a></li>
+        </ul>
+        <a href="#jelajahi" class="btn btn-primary nav-cta">Jelajahi Kreatifan →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow eyebrow-light">PLATFORM KREATIF INDONESIA</p>
+          <h1>From Idea<br>to Release.</h1>
+          <p class="hero-subtitle">Tempat ide kreatif menemukan dukungan, berkembang, dan akhirnya menjadi karya nyata.</p>
+          <div class="hero-actions">
+            <a href="#tentang" class="btn btn-white">Kenali Kreatifan →</a>
+            <a href="#untuk-kreator" class="link-light">Untuk kreator →</a>
+          </div>
+          <p class="hero-categories">GAME / FILM / ILUSTRASI / MUSIK / DAN LAINNYA</p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-collage">
+            <div class="collage-item collage-main">
+              <img src="assets/images/karya-1.jpg"
+                   onerror="this.onerror=null;this.src='https://picsum.photos/seed/karya1/900/700'"
+                   alt="Ilustrasi dunia fantasi Ruang Rimba">
+            </div>
+            <div class="collage-item collage-top-right">
+              <img src="assets/images/karya-2.jpg"
+                   onerror="this.onerror=null;this.src='https://picsum.photos/seed/karya2/900/700'"
+                   alt="Adegan film independen Lentera Kota">
+            </div>
+            <div class="collage-item collage-bottom-left">
+              <img src="assets/images/layanan-1.jpg"
+                   onerror="this.onerror=null;this.src='https://picsum.photos/seed/layanan1/800/600'"
+                   alt="Koleksi karya cetak Aksara">
+            </div>
+          </div>
+
+          <article class="project-float-card">
+            <div class="project-float-thumb">
+              <img src="assets/images/karya-1.jpg"
+                   onerror="this.onerror=null;this.src='https://picsum.photos/seed/karya1/900/700'"
+                   alt="Thumbnail proyek Ruang Rimba">
+            </div>
+            <div class="project-float-body">
+              <p class="project-float-title">RUANG RIMBA</p>
+              <p class="project-float-meta">Game · Studio Rimba</p>
+              <div class="progress-bar" aria-label="Progres pendanaan 72 persen">
+                <span class="progress-fill" style="width: 72%;"></span>
+              </div>
+              <div class="project-float-stats">
+                <span>72% didanai</span>
+                <span>Rp36 jt terkumpul</span>
+              </div>
+              <a href="#fund" class="btn btn-primary btn-sm btn-block">Dukung proyek</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kenapa Kreatifan -->
+    <section id="tentang" class="section section-about">
+      <div class="container">
+        <p class="eyebrow">KENAPA KREATIFAN?</p>
+        <div class="about-grid reveal">
+          <h2>Sebuah ide layak mendapat kesempatan.</h2>
+          <p class="lead-muted">Banyak karya kreatif berhenti sebelum sempat hadir. Modal terbatas, audiens sulit dijangkau, dan pendukung tidak selalu tahu bagaimana proyek berkembang.</p>
+        </div>
+        <p class="about-statement reveal">Kreatifan menghubungkan kreator dan pendukung dari awal hingga akhir.</p>
+      </div>
+    </section>
+
+    <!-- 01 / Discover -->
+    <section id="fitur" class="section section-feature">
+      <div class="container feature-grid">
+        <div class="feature-copy reveal">
+          <p class="eyebrow">01 / DISCOVER</p>
+          <h2>Temukan karya sebelum rilis.</h2>
+          <p class="body-text">Jelajahi game, film, komik, ilustrasi, musik, dan karya lokal lainnya. Kenali kreator lewat video pendek dan ikuti proyek yang menarik perhatianmu.</p>
+          <p class="feature-tags">Discovery feed · Follow kreator · Video pendek</p>
+        </div>
+
+        <div class="feature-showcase lavender-box reveal">
+          <div class="discover-cards">
+            <article class="mini-card">
+              <img src="assets/images/karya-2.jpg"
+                   onerror="this.onerror=null;this.src='https://picsum.photos/seed/karya2/900/700'"
+                   alt="Lentera Kota film independen">
+              <div class="mini-card-body">
+                <h3>Lentera Kota</h3>
+                <p>Film independen</p>
+              </div>
+            </article>
+            <article class="mini-card">
+              <img src="assets/images/layanan-1.jpg"
+                   onerror="this.onerror=null;this.src='https://picsum.photos/seed/layanan1/800/600'"
+                   alt="Karya cetak Aksara">
+            </article>
+          </div>
+
+          <div class="phone-mockup">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <p class="phone-header">Jelajahi</p>
+              <p class="phone-label">Pilihan untukmu</p>
+              <img src="assets/images/karya-1.jpg"
+                   onerror="this.onerror=null;this.src='https://picsum.photos/seed/karya1/900/700'"
+                   alt="Pratinjau Ruang Rimba di aplikasi">
+              <div class="phone-card-info">
+                <p class="phone-title">Ruang Rimba</p>
+                <p class="phone-meta">Studio Rimba · Game</p>
+                <div class="progress-bar">
+                  <span class="progress-fill" style="width: 72%;"></span>
+                </div>
+                <p class="phone-stats">Rp36 jt · 72% didanai</p>
+                <a href="#fund" class="btn btn-primary btn-sm btn-block">Dukung proyek</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Fund -->
+    <section id="fund" class="section section-feature">
+      <div class="container feature-grid feature-grid-reverse">
+        <div class="fund-visual reveal">
+          <img src="assets/images/karya-1.jpg"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/karya1/900/700'"
+               alt="Latar proyek Ruang Rimba" class="fund-bg">
+          <div class="fund-card">
+            <h3>Dukung Ruang Rimba</h3>
+            <p class="fund-label">Pilih jumlah kontribusi</p>
+            <div class="fund-amounts" role="group" aria-label="Pilihan jumlah kontribusi">
+              <button type="button" class="amount-btn" data-amount="25000">Rp25.000</button>
+              <button type="button" class="amount-btn is-active" data-amount="50000">Rp50.000</button>
+              <button type="button" class="amount-btn" data-amount="100000">Rp100.000</button>
+            </div>
+            <p class="fund-method-title">QRIS</p>
+            <p class="fund-method-sub">Transfer bank · E-wallet</p>
+            <a href="#jelajahi" class="btn btn-primary btn-block">Lanjutkan donasi</a>
+          </div>
+        </div>
+
+        <div class="feature-copy reveal">
+          <p class="eyebrow">02 / FUND</p>
+          <h2>Dukung ide yang kamu percaya.</h2>
+          <p class="body-text">Bantu proyek berkembang sejak tahap konsep. Tentukan sendiri jumlah kontribusimu dan dukung dengan QRIS, transfer bank, atau e-wallet.</p>
+          <p class="feature-tags">Pendanaan berkelanjutan · Reward individu</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Develop & Protect -->
+    <section id="cara-kerja" class="section section-develop">
+      <div class="container">
+        <div class="develop-header reveal">
+          <div>
+            <p class="eyebrow">03 / DEVELOP &amp; PROTECT</p>
+            <h2>Bukan sekadar berdonasi.<br>Ikuti perjalanannya.</h2>
+          </div>
+          <p class="body-text">Kreator membagikan perkembangan mingguan. Pendukung dapat melihat roadmap, laporan dana terverifikasi, dan status pencairan.</p>
+        </div>
+
+        <div class="develop-grid">
+          <div class="lavender-box roadmap-card reveal">
+            <h3>Ruang Rimba / Development roadmap</h3>
+            <ol class="roadmap-steps">
+              <li class="is-done">
+                <span class="step-dot" aria-hidden="true"></span>
+                <span class="step-name">Concept</span>
+                <span class="step-status">Selesai</span>
+              </li>
+              <li class="is-done">
+                <span class="step-dot" aria-hidden="true"></span>
+                <span class="step-name">Alpha</span>
+                <span class="step-status">Selesai</span>
+              </li>
+              <li class="is-current">
+                <span class="step-dot" aria-hidden="true"></span>
+                <span class="step-name">Beta</span>
+                <span class="step-status">Berjalan</span>
+              </li>
+              <li>
+                <span class="step-dot" aria-hidden="true"></span>
+                <span class="step-name">Release</span>
+                <span class="step-status">Direncanakan</span>
+              </li>
+            </ol>
+            <div class="roadmap-footer">
+              <p class="roadmap-payout-title">Pencairan dana</p>
+              <p class="roadmap-payout-desc">Setiap 3 bulan setelah verifikasi progres.</p>
+              <a href="#jelajahi" class="feature-tags">Laporan terverifikasi tersedia bagi pendukung.</a>
+            </div>
+          </div>
+
+          <div class="transparency-card reveal">
+            <p class="eyebrow eyebrow-light">TRANSPARANSI DANA</p>
+            <p class="transparency-total">Rp36.000.000</p>
+            <p class="transparency-sub">Dana terkumpul</p>
+            <ul class="transparency-list">
+              <li>
+                <div>
+                  <p class="item-name">Concept artwork</p>
+                  <p class="item-status">Terverifikasi</p>
+                </div>
+                <span class="item-amount">Rp2.000.000</span>
+              </li>
+              <li>
+                <div>
+                  <p class="item-name">Game assets</p>
+                  <p class="item-status">Terverifikasi</p>
+                </div>
+                <span class="item-amount">Rp1.250.000</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Reward & Release -->
+    <section class="section section-feature">
+      <div class="container feature-grid">
+        <div class="feature-copy reveal">
+          <p class="eyebrow">04 / REWARD &amp; RELEASE</p>
+          <h2>Jadi bagian dari karya itu.</h2>
+          <p class="body-text">Dapatkan reward berdasarkan kontribusi, milestone bersama, serta Supporter Wrapped yang bisa kamu bagikan. Setelah karya dirilis, temukan dan beli hasilnya di marketplace.</p>
+          <p class="feature-tags">Reward eksklusif · Supporter badge · Marketplace</p>
+        </div>
+
+        <div class="lavender-box release-showcase reveal">
+          <img src="assets/images/layanan-1.jpg"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/layanan1/800/600'"
+               alt="Koleksi art print Aksara" class="release-img">
+          <div class="release-card">
+            <p class="eyebrow">AKSARA / ART PRINT COLLECTION</p>
+            <h3>Karya sudah rilis.</h3>
+            <div class="release-card-bottom">
+              <span class="release-price">Rp125.000</span>
+              <a href="#jelajahi" class="btn btn-primary btn-sm">Lihat karya →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Untuk Kreator -->
+    <section id="untuk-kreator" class="section section-creator">
+      <div class="container creator-grid">
+        <div class="creator-copy reveal">
+          <p class="eyebrow eyebrow-light">UNTUK KREATOR</p>
+          <h2>Punya ide?<br>Bawa sampai rilis.</h2>
+          <p class="creator-text">Atur pendanaan, roadmap, reward, dan pembaruan proyek dari Creator Studio. Saat karya selesai, terbitkan langsung ke marketplace.</p>
+          <a href="#jelajahi" class="btn btn-primary">Kenali Creator Studio →</a>
+        </div>
+
+        <div class="studio-card reveal">
+          <p class="studio-breadcrumb">Kreatifan / Creator Studio</p>
+          <h3>Ruang Rimba</h3>
+          <p class="studio-sub">Workspace / Project management</p>
+          <div class="studio-stats">
+            <div class="studio-stat-box">
+              <span>Dana terkumpul</span>
+              <strong>Rp36 jt</strong>
+            </div>
+            <div class="studio-stat-box">
+              <span>Funding progress</span>
+              <strong>72%</strong>
+            </div>
+          </div>
+          <p class="studio-roadmap-label">Roadmap</p>
+          <div class="progress-bar">
+            <span class="progress-fill" style="width: 68%;"></span>
+          </div>
+          <p class="studio-stages">Concept / Alpha / Beta / Release</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section id="jelajahi" class="section section-cta">
+      <div class="container cta-inner reveal">
+        <h2>Karya berikutnya bisa<br>berawal dari kamu.</h2>
+        <p class="cta-subtitle">Dukung ide yang kamu sukai. Atau mulai perjalanan karyamu sendiri.</p>
+        <div class="cta-actions">
+          <a href="#fitur" class="btn btn-dark">Jelajahi Kreatifan →</a>
+          <a href="#untuk-kreator" class="btn btn-white">Untuk kreator →</a>
+        </div>
+        <p class="cta-tagline">FROM IDEA TO RELEASE.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span class="brand-text">Kreatifan</span>
+        </a>
+        <p class="footer-tagline">From Idea to Release.</p>
+        <p class="footer-desc">Ruang untuk karya kreatif Indonesia.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>JELAJAHI</h4>
+        <ul>
+          <li><a href="#fitur">Proyek kreatif</a></li>
+          <li><a href="#cara-kerja">Marketplace</a></li>
+          <li><a href="#fitur">Video pendek</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>KREATOR</h4>
+        <ul>
+          <li><a href="#untuk-kreator">Mulai proyek</a></li>
+          <li><a href="#untuk-kreator">Creator Studio</a></li>
+          <li><a href="#cara-kerja">Panduan kreator</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>BANTUAN</h4>
+        <ul>
+          <li><a href="#cara-kerja">Cara kerja</a></li>
+          <li><a href="#tentang">Pusat bantuan</a></li>
+          <li><a href="#cara-kerja">Transparansi</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© Kreatifan · Indonesia</p>
+      <div class="footer-legal">
+        <a href="#tentang">Privasi</a>
+        <a href="#tentang">Ketentuan layanan</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
